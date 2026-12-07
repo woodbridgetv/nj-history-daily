@@ -5,12 +5,19 @@
     <link>https://woodbridgetv.github.io/nj-history-daily</link>
     <description>A daily, date-specific New Jersey history feature for community television.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:43:57 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:49:56 -0500</lastBuildDate>
     <item>
-      <title>This Day in New Jersey History</title>
-      <description>Today's New Jersey history entry is being researched and will be added to the daily archive. Visit the New Jersey State Archives for more history: https://www.nj.gov/state/archives/</description>
-      <guid isPermaLink="false">https://woodbridgetv.github.io/nj-history-daily/#pending-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 13:43:57 -0500</pubDate>
+      <title>This Day in New Jersey History — December 7: Edison demonstrates the phonograph</title>
+      <description>On December 7, 1877, Thomas Edison demonstrated his phonograph at the offices of Scientific American in New York. The invention had been developed in New Jersey. Source: National Park Service (https://www.nps.gov/edis/learn/historyculture/phonograph.htm)</description>
+      <link>https://www.nps.gov/edis/learn/historyculture/phonograph.htm</link>
+      <guid isPermaLink="false">https://woodbridgetv.github.io/nj-history-daily/#12-07-1877-1</guid>
+      <pubDate>Mon, 07 Dec 2026 18:49:56 -0500</pubDate>
+    </item>
+    <item>
+      <title>This Day in New Jersey History — December 7: USS New Jersey is launched</title>
+      <description>On December 7, 1942, the battleship USS New Jersey was launched at the Philadelphia Navy Yard, with New Jersey Governor Charles Edison and his wife Carolyn attending. Source: U.S. Navy / New Jersey historical research</description>
+      <guid isPermaLink="false">https://woodbridgetv.github.io/nj-history-daily/#12-07-1942-2</guid>
+      <pubDate>Mon, 07 Dec 2026 18:49:56 -0500</pubDate>
     </item>
   </channel>
 </rss>
