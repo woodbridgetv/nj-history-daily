@@ -5,12 +5,13 @@
     <link>https://woodbridgetv.github.io/nj-history-daily</link>
     <description>A daily, date-specific New Jersey history feature for community television.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:14:34 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:25:16 -0500</lastBuildDate>
     <item>
-      <title>This Day in New Jersey History — December 25: Washington leads the Delaware River crossing</title>
-      <description>On December 25, 1776, George Washington led Continental Army troops across the Delaware River from Pennsylvania into New Jersey in preparation for the attack at Trenton. Source: National Park Service</description>
-      <guid isPermaLink="false">https://woodbridgetv.github.io/nj-history-daily/#12-25-1776-1</guid>
-      <pubDate>Fri, 25 Dec 2026 12:14:34 -0500</pubDate>
+      <title>This Day in New Jersey History — December 26: Washington's forces win the Battle of Trenton</title>
+      <description>On December 26, 1776, George Washington's troops surprised Hessian forces in Trenton and won an important American victory during the Revolutionary War. Source: National Park Service (https://www.nps.gov/subjects/americanrevolution/timeline.htm)</description>
+      <link>https://www.nps.gov/subjects/americanrevolution/timeline.htm</link>
+      <guid isPermaLink="false">https://woodbridgetv.github.io/nj-history-daily/#12-26-1776-1</guid>
+      <pubDate>Sat, 26 Dec 2026 11:25:16 -0500</pubDate>
     </item>
   </channel>
 </rss>
